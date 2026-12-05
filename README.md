@@ -1,3 +1,5 @@
+> **Status: experimental, not maintained.** This was a learning project for MCP and static analysis (Python AST + TypeScript). Some features are unfinished and may not work on real projects. The repository is archived.
+
 <img src="docs/images/hero.svg" width="100%" alt="TraceFlow — see what your AI is building. A live map of your app, what the agent just changed, and real requests from web to API to database." />
 
 <img src="docs/images/readme/label-see.svg" width="100%" alt="See it" />
